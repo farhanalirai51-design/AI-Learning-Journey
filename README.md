@@ -2,7 +2,7 @@
 
 Hi, I'm Farhan Ali.
 This repository documents my journey of learning Artificial Intelligence and Software Development.
-## Goals
+## Current Goals
 Learn AI fundamentals
 Learn Python
 Build projects
